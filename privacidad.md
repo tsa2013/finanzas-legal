@@ -6,7 +6,7 @@
 
 **Antoni Soriano**
 Vinaròs (Castellón), España
-Correo de contacto: `[TU-CORREO]`
+Correo de contacto: `tonet1987@gmail.com`
 
 Esta aplicación es un proyecto personal sin ánimo de lucro. No existe una
 empresa detrás ni se presta un servicio comercial a terceros.
